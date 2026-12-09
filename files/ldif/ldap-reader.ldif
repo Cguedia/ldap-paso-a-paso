@@ -1,0 +1,6 @@
+dn: cn=ldap-reader,dc=cristobal,dc=test
+objectClass: organizationalRole
+objectClass: simpleSecurityObject
+cn: ldap-reader
+description: Cuenta de lectura para Apache
+userPassword: {SSHA}NFOrE0U0NUkFH5fDsg9YiNxJV/Sh4IBT
