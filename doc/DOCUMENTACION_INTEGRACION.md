@@ -121,7 +121,7 @@ Las capturas se guardan en la carpeta `capturas/`. Se han numerado en el orden d
 
 Estado de Vagrant: las máquinas dns, negocio y ldap aparecen en ejecución.
 
-![Captura 01](capturas/1.png)
+![Captura 01](../capturas/1.png)
 
 ### Captura 02
 
