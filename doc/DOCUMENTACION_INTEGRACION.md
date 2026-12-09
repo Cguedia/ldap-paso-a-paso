@@ -127,98 +127,98 @@ Estado de Vagrant: las máquinas dns, negocio y ldap aparecen en ejecución.
 
 Pantalla de configuración del paquete slapd solicitando la contraseña administrativa. No se muestra la contraseña.
 
-![Captura 02](capturas/2.png)
+![Captura 02](../capturas/2.png)
 
 ### Captura 03
 
 Configuración del dominio DNS de LDAP: cristobal.test.
 
-![Captura 03](capturas/3.png)
+![Captura 03](../capturas/3.png)
 
 ### Captura 04
 
 Consulta de la entrada base del directorio: dc=cristobal,dc=test y organización Empresa S.A.
 
-![Captura 04](capturas/4.png)
+![Captura 04](../capturas/4.png)
 
 ### Captura 05
 
 Creación de la carpeta compartida files/ldif.
 
-![Captura 05](capturas/5.png)
+![Captura 05](../capturas/5.png)
 
 ### Captura 06
 
 Contenido del LDIF que crea las unidades organizativas Usuarios y Grupos.
 
-![Captura 06](capturas/6.png)
+![Captura 06](../capturas/6.png)
 
 ### Captura 07
 
 Carga correcta de las unidades organizativas mediante ldapadd.
 
-![Captura 07](capturas/7.png)
+![Captura 07](../capturas/7.png)
 
 ### Captura 08
 
 Definición LDIF del grupo posixGroup webusers, con gidNumber 2000 y memberUid jdoe.
 
-![Captura 08](capturas/8.png)
+![Captura 08](../capturas/8.png)
 
 ### Captura 09
 
 Carga correcta del grupo webusers mediante ldapadd.
 
-![Captura 09](capturas/9.png)
+![Captura 09](../capturas/9.png)
 
 ### Captura 10
 
 Generación de un hash de contraseña con slappasswd. El valor del hash se ha ocultado en esta copia.
 
-![Captura 10](capturas/10.png)
+![Captura 10](../capturas/10.png)
 
 ### Captura 11
 
 Definición del usuario jdoe en usuarios.ldif. El hash de userPassword se ha ocultado en esta copia.
 
-![Captura 11](capturas/11.png)
+![Captura 11](../capturas/11.png)
 
 ### Captura 12
 
 Carga correcta de la entrada uid=jdoe mediante ldapadd.
 
-![Captura 12](capturas/12.png)
+![Captura 12](../capturas/12.png)
 
 ### Captura 13
 
 Autenticación LDAP correcta de jdoe: ldapwhoami devuelve su DN.
 
-![Captura 13](capturas/13.png)
+![Captura 13](../capturas/13.png)
 
 ### Captura 14
 
 Generación adicional de un hash con slappasswd. El valor del hash se ha ocultado en esta copia.
 
-![Captura 14](capturas/14.png)
+![Captura 14](../capturas/14.png)
 
 ### Captura 15
 
 Archivo ldap-reader.conf que permite a Apache consultar el directorio LDAP sin necesidad de autenticación. El valor del hash se ha ocultado en esta copia.
 
-![Captura 15](capturas/15.png)
+![Captura 15](../capturas/15.png)
 
 ### Captura 16
 
  los módulos de Apache necesarios para la autenticación LDAP.
 
-![Captura 15](capturas/18.png)
+![Captura 15](../capturas/18.png)
 
-![Captura 15](capturas/20.png)
+![Captura 15](../capturas/20.png)
 
 ### Captura 17
 
 Fichero de configuración de Apache ldap-auth.conf que protege la ruta /privado/ y consulta el servidor LDAP.
-![Captura 15](capturas/19.png)
+![Captura 15](../capturas/19.png)
 
 ### Capturas o informe de pruebas (Logs):
 
@@ -230,22 +230,22 @@ Fichero de configuración de Apache ldap-auth.conf que protege la ruta /privado/
 
 Salida de la consulta ldapsearch sobre el árbol completo (dc=tunombre,dc=test).
 
-![Captura 15](capturas/16.png)
+![Captura 15](../capturas/16.png)
 
 
 
 Salida de la consulta ldapsearch sobre el árbol completo (dc=tunombre,dc=test) mostrando la entrada base, ou=Usuarios, ou=Grupos, uid=jdoe y cn=webusers.
 
-![Captura 15](capturas/17.png)
+![Captura 15](../capturas/17.png)
 
 
 
 
-![Captura 15](capturas/22 no entra.png)
+![Captura 15](../capturas/22noentra.png)
 
 Acceso no autorizado a la página privada de Apache con usuario jdoe y contraseña incorrecta. La respuesta HTTP es 401 Unauthorized.
 
-![Captura 15](capturas/23 si entra.png)
+![Captura 15](../capturas/23sientra.png)
 
 Acceso satisfactorio a la página privada de Apache con usuario jdoe y contraseña correcta. La respuesta HTTP es 200 OK.
 
