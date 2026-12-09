@@ -241,11 +241,11 @@ Salida de la consulta ldapsearch sobre el árbol completo (dc=tunombre,dc=test) 
 
 
 
-![Captura 15](../capturas/22noentra.png)
+![Captura 15](capturas/22 no entra.png)
 
 Acceso no autorizado a la página privada de Apache con usuario jdoe y contraseña incorrecta. La respuesta HTTP es 401 Unauthorized.
 
-![Captura 15](../capturas/23sientra.png)
+![Captura 15](capturas/23 si entra.png)
 
 Acceso satisfactorio a la página privada de Apache con usuario jdoe y contraseña correcta. La respuesta HTTP es 200 OK.
 
